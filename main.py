@@ -11,12 +11,12 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Visualize Multi-Agent Path Finding solutions.")
     parser.add_argument(
         "--map",
-        default="examples/simple_map.txt",
+        default="examples/random-32-32-20.txt",
         help="Path to a text map file. '#' is obstacle; '.', spaces, S/G, and digits are free.",
     )
     parser.add_argument(
         "--solution",
-        default="examples/simple_solution.json",
+        default="examples/random-32-32-20-solution.json",
         help="Path to solution JSON containing agents with start, goal, and path.",
     )
     parser.add_argument("--width", type=int, default=960, help="Initial window width.")

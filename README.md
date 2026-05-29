@@ -42,10 +42,18 @@ python -m pip install pygame
 python main.py
 ```
 
+By default, this opens `examples/random-32-32-20.txt` with a 10-agent solution.
+
 Or pass your own files:
 
 ```bash
 python main.py --map path/to/map.txt --solution path/to/solution.json
+```
+
+The smaller starter demo is still available:
+
+```bash
+python main.py --map examples/simple_map.txt --solution examples/simple_solution.json
 ```
 
 ## Controls
